@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO básico -->
+  <title>EGX mkt — Marketing e Publicidade com IA para Empresas Locais</title>
+  <meta name="description" content="A EGX mkt usa inteligência artificial para entregar marketing e publicidade de alto nível para empresas locais e profissionais liberais. Conteúdo, SEO, anúncios e muito mais." />
+  <meta name="keywords" content="marketing digital, publicidade, inteligência artificial, SEO, Google Ads, redes sociais, empresas locais, profissionais liberais, agência de marketing" />
+  <meta name="author" content="EGX mkt" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://egxmkt.com.br/" />
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EGX mkt" />
+  <meta property="og:url" content="https://egxmkt.com.br/" />
+  <meta property="og:title" content="EGX mkt — Marketing e Publicidade com IA" />
+  <meta property="og:description" content="Marketing e publicidade com inteligência artificial para empresas locais e profissionais liberais. Resultados reais, entrega consistente." />
+  <meta property="og:image" content="https://egxmkt.com.br/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EGX mkt — Marketing e Publicidade com IA" />
+  <meta name="twitter:description" content="Marketing e publicidade com inteligência artificial para empresas locais e profissionais liberais." />
+  <meta name="twitter:image" content="https://egxmkt.com.br/og-image.jpg" />
+
+  <!-- Schema.org — LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "EGX mkt",
+    "description": "Agência de marketing e publicidade com inteligência artificial para empresas locais e profissionais liberais.",
+    "url": "https://egxmkt.com.br",
+    "email": "egxempresa@gmail.com",
+    "telephone": "+55-86-9-8169-0159",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+55-86-9-8169-0159",
+      "contactType": "customer service",
+      "availableLanguage": "Portuguese",
+      "contactOption": "TollFree"
+    },
+    "sameAs": [],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Soluções de Marketing com IA",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Conteúdo para Redes Sociais" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Anúncios Pagos (Google e Meta)" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gestão de Reputação Online" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Análise de Dados" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sites e Landing Pages" } }
+      ]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0A0A0A;
+      --dark:    #111318;
+      --blue:    #3D9FD8;
+      --blue-dim: rgba(61,159,216,0.15);
+      --blue-border: rgba(61,159,216,0.2);
+      --silver:  #B0B8C1;
+      --white:   #F0F0F0;
+      --muted:   #6B7280;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.5; transform: scale(1); }
+      50%       { opacity: 0.9; transform: scale(1.08); }
+    }
+
+    @keyframes float-orb {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33%       { transform: translate(40px, -30px) scale(1.05); }
+      66%       { transform: translate(-20px, 20px) scale(0.97); }
+    }
+
+    @keyframes scan-line {
+      0%   { transform: translateY(-100%); opacity: 0; }
+      10%  { opacity: 1; }
+      90%  { opacity: 1; }
+      100% { transform: translateY(100vh); opacity: 0; }
+    }
+
+    @keyframes blink-cursor {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 60px;
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--blue-border);
+    }
+
+    .nav-logo img { height: 44px; display: block; }
+
+    .nav-logo-text {
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      display: none;
+    }
+
+    .nav-logo-text span { color: var(--blue); }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--silver);
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+
+    .nav-cta {
+      background: var(--blue);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s;
+    }
+
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 140px 60px 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* orbs animados */
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(61,159,216,0.14) 0%, transparent 70%);
+      pointer-events: none;
+      animation: float-orb 12s ease-in-out infinite;
+    }
+
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(61,159,216,0.07) 0%, transparent 70%);
+      pointer-events: none;
+      animation: float-orb 16s ease-in-out infinite reverse;
+    }
+
+    /* scan line sutil */
+    .hero-scan {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(61,159,216,0.4), transparent);
+      animation: scan-line 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    /* grid de fundo */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(61,159,216,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(61,159,216,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+    }
+
+    .hero-inner {
+      max-width: 760px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* entrada animada dos elementos */
+    .hero-kicker-wrap {
+      animation: fadeUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.1s both;
+    }
+
+    .hero-h1 {
+      animation: fadeUp 0.8s cubic-bezier(0.22,1,0.36,1) 0.25s both;
+    }
+
+    .hero-sub-wrap {
+      animation: fadeUp 0.8s cubic-bezier(0.22,1,0.36,1) 0.4s both;
+    }
+
+    .hero-actions-wrap {
+      animation: fadeUp 0.8s cubic-bezier(0.22,1,0.36,1) 0.55s both;
+    }
+
+    /* cursor piscante no título */
+    .hero-cursor {
+      display: inline-block;
+      width: 4px;
+      height: 0.85em;
+      background: var(--blue);
+      vertical-align: middle;
+      margin-left: 6px;
+      animation: blink-cursor 1s step-end infinite;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 24px;
+    }
+
+    .hero-rule {
+      display: inline-block;
+      width: 40px;
+      height: 3px;
+      background: var(--blue);
+      vertical-align: middle;
+      margin-right: 12px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 7vw, 88px);
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      margin-bottom: 28px;
+    }
+
+    h1 span { color: var(--blue); }
+
+    .hero-sub {
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--silver);
+      max-width: 520px;
+      line-height: 1.65;
+      margin-bottom: 48px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--blue);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 16px 32px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--silver);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 16px 32px;
+      border-radius: 8px;
+      border: 1px solid var(--blue-border);
+      letter-spacing: 0.02em;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-secondary:hover { border-color: var(--blue); color: var(--white); }
+
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    /* ── SECTIONS ── */
+    section { padding: 100px 60px; }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-kicker::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 3px;
+      background: var(--blue);
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .section-sub {
+      font-size: 17px;
+      color: var(--silver);
+      max-width: 540px;
+      line-height: 1.65;
+      margin-bottom: 60px;
+    }
+
+    /* ── SOBRE ── */
+    #sobre {
+      background: var(--dark);
+      border-top: 1px solid var(--blue-border);
+      border-bottom: 1px solid var(--blue-border);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .sobre-text p {
+      color: var(--silver);
+      font-size: 16px;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    .sobre-text p:last-child { margin-bottom: 0; }
+
+    .sobre-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .stat-card {
+      background: var(--black);
+      border: 1px solid var(--blue-border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--silver);
+      letter-spacing: 0.04em;
+    }
+
+    /* ── SERVIÇOS ── */
+    #servicos { max-width: 1200px; margin: 0 auto; }
+
+    #servicos > * { max-width: 1200px; }
+
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .servico-card {
+      background: var(--dark);
+      border: 1px solid var(--blue-border);
+      border-radius: 12px;
+      padding: 36px 32px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .servico-card:hover {
+      border-color: var(--blue);
+      box-shadow: 0 4px 32px rgba(61,159,216,0.12);
+    }
+
+    .servico-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--blue-dim);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .servico-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .servico-card p {
+      font-size: 14px;
+      color: var(--silver);
+      line-height: 1.65;
+    }
+
+    /* ── COMO FUNCIONA ── */
+    #como-funciona {
+      background: var(--dark);
+      border-top: 1px solid var(--blue-border);
+      border-bottom: 1px solid var(--blue-border);
+    }
+
+    .como-inner { max-width: 1100px; margin: 0 auto; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      counter-reset: steps;
+    }
+
+    .step {
+      position: relative;
+      padding-top: 20px;
+    }
+
+    .step-number {
+      font-size: 64px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      color: var(--blue-dim);
+      line-height: 1;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--blue) 0%, rgba(61,159,216,0.3) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .step h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .step p {
+      font-size: 14px;
+      color: var(--silver);
+      line-height: 1.65;
+    }
+
+    /* ── RESULTADOS (PLACEHOLDER) ── */
+    #resultados { max-width: 1100px; margin: 0 auto; }
+
+    .resultados-placeholder {
+      border: 1px dashed var(--blue-border);
+      border-radius: 12px;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .resultados-placeholder p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* ────────────────────────────────────────────
+       LEADS — seção desativada
+       Para ativar: remova o atributo hidden do
+       elemento <section id="leads"> abaixo
+    ──────────────────────────────────────────── */
+    #leads { max-width: 600px; margin: 0 auto; text-align: center; }
+
+    .form-card {
+      background: var(--dark);
+      border: 1px solid var(--blue-border);
+      border-radius: 16px;
+      padding: 56px 48px;
+    }
+
+    .form-card h2 { margin-bottom: 12px; }
+
+    .form-card .section-sub { margin: 0 auto 36px; }
+
+    .form-group { margin-bottom: 16px; text-align: left; }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--silver);
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      background: var(--black);
+      border: 1px solid var(--blue-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus { border-color: var(--blue); }
+
+    .form-group select option { background: var(--dark); }
+
+    .btn-form {
+      width: 100%;
+      background: var(--blue);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      margin-top: 8px;
+      transition: opacity 0.2s;
+    }
+
+    .btn-form:hover { opacity: 0.88; }
+
+    /* ── CTA FINAL ── */
+    #cta-final {
+      background: var(--dark);
+      border-top: 1px solid var(--blue-border);
+      text-align: center;
+    }
+
+    #cta-final .cta-inner { max-width: 640px; margin: 0 auto; }
+
+    #cta-final h2 { margin-bottom: 16px; }
+
+    #cta-final p {
+      color: var(--silver);
+      font-size: 17px;
+      margin-bottom: 40px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 40px 60px;
+      border-top: 1px solid var(--blue-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    footer img { height: 36px; }
+
+    .footer-info {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .footer-info a {
+      color: var(--blue);
+      transition: opacity 0.2s;
+    }
+
+    .footer-info a:hover { opacity: 0.75; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wpp-float {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      width: 56px;
+      height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      z-index: 200;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .wpp-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 28px rgba(37,211,102,0.45);
+    }
+
+    .wpp-float svg { width: 28px; height: 28px; fill: #fff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+      section, #hero { padding: 80px 24px; }
+      .sobre-grid { grid-template-columns: 1fr; gap: 48px; }
+      .servicos-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      footer { flex-direction: column; gap: 20px; text-align: center; }
+      .footer-info { text-align: center; }
+    }
+
+    @media (max-width: 540px) {
+      h1 { font-size: 42px; }
+      .steps { grid-template-columns: 1fr; }
+      .sobre-stats { grid-template-columns: 1fr 1fr; }
+      .form-card { padding: 36px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#hero">
+      <img src="../identidade/logo.png" alt="EGX mkt" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
+      <span class="nav-logo-text">EGX <span>mkt</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+    </ul>
+    <a class="nav-cta" href="https://wa.me/5586981690159?text=Olá%2C%20vim%20pelo%20site%20da%20EGX%20mkt%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
+      Falar no WhatsApp
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-inner">
+      <div class="hero-kicker-wrap">
+        <div class="hero-kicker">
+          <span class="hero-rule"></span>Marketing com inteligência artificial
+        </div>
+      </div>
+      <div class="hero-h1">
+        <h1>Sua empresa<br />vista em <span>todo lugar.<span class="hero-cursor"></span></span></h1>
+      </div>
+      <div class="hero-sub-wrap">
+        <p class="hero-sub">
+          A EGX mkt usa IA pra entregar marketing e publicidade de alto nível pra empresas locais e profissionais liberais — com a velocidade e consistência que só tecnologia consegue.
+        </p>
+      </div>
+      <div class="hero-actions-wrap">
+        <div class="hero-actions">
+          <a class="btn-primary" href="https://wa.me/5586981690159?text=Olá%2C%20vim%20pelo%20site%20da%20EGX%20mkt%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Falar com a EGX mkt
+          </a>
+          <a class="btn-secondary" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="sobre-grid">
+      <div class="sobre-text">
+        <div class="section-kicker">Sobre a EGX mkt</div>
+        <h2>Marketing que<br />entrega resultado.</h2>
+        <p>
+          A EGX mkt nasceu pra resolver um problema real de quem tem negócio: marketing que funciona custa caro e demora pra acontecer. A gente muda esse jogo usando inteligência artificial pra entregar mais rápido, com mais consistência e a um custo que faz sentido.
+        </p>
+        <p>
+          Atendemos empresas locais de todos os segmentos e profissionais liberais que querem presença digital de verdade — não só posts bonitos, mas estratégia que converte.
+        </p>
+      </div>
+      <div class="sobre-stats">
+        <div class="stat-card">
+          <div class="stat-number">IA</div>
+          <div class="stat-label">Em cada entrega</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">6</div>
+          <div class="stat-label">Soluções integradas</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">360°</div>
+          <div class="stat-label">Visão do negócio</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">+</div>
+          <div class="stat-label">Resultados reais</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="section-kicker">O que entregamos</div>
+    <h2>Soluções completas<br />para o seu negócio.</h2>
+    <p class="section-sub">Cada serviço é estruturado com IA — mais rápido, mais consistente e com estratégia em cada etapa.</p>
+
+    <div class="servicos-grid">
+
+      <div class="servico-card">
+        <div class="servico-icon">📱</div>
+        <h3>Conteúdo para Redes Sociais</h3>
+        <p>Criação de carrosséis, posts e legendas com a identidade visual da sua marca. Produção diária com consistência que só IA consegue manter.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-icon">🔍</div>
+        <h3>SEO</h3>
+        <p>Estratégia completa em 8 passos: pesquisa de demanda, análise de concorrência, otimização on-page, produção de conteúdo e monitoramento de resultados.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-icon">📊</div>
+        <h3>Anúncios Pagos</h3>
+        <p>Campanhas estruturadas para Google Ads e Meta Ads. Da criação ao relatório semanal com alertas e recomendações baseadas em dados reais.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-icon">⭐</div>
+        <h3>Gestão de Reputação</h3>
+        <p>Respostas profissionais para avaliações do Google com o tom da sua marca. Sua reputação online gerenciada com consistência e agilidade.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-icon">📈</div>
+        <h3>Análise de Dados</h3>
+        <p>Leitura de relatórios, planilhas e dados do negócio com entrega de resumo executivo. Decisões baseadas em número, não em achismo.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-icon">🌐</div>
+        <h3>Sites e Landing Pages</h3>
+        <p>Criação de presença digital completa — do site institucional à landing page de conversão, com identidade visual aplicada e otimizado pra SEO.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div class="como-inner">
+      <div class="section-kicker">Processo</div>
+      <h2>Como a gente trabalha.</h2>
+      <p class="section-sub">Simples, direto e sem enrolação. Do primeiro contato à entrega.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <h3>Diagnóstico</h3>
+          <p>Entendemos o negócio, o público e onde estão as oportunidades de crescimento antes de propor qualquer solução.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <h3>Estratégia</h3>
+          <p>Montamos um plano personalizado com as soluções que fazem sentido pro seu momento e objetivo.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <h3>Execução</h3>
+          <p>Colocamos tudo em prática com consistência — conteúdo, campanhas, SEO. Nada fica pela metade.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <h3>Resultados</h3>
+          <p>Monitoramos, ajustamos e reportamos. Você acompanha o que tá funcionando e o que evoluiu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section id="resultados">
+    <div class="section-kicker">Resultados</div>
+    <h2>Cases e depoimentos.</h2>
+    <p class="section-sub">Em breve os primeiros resultados dos nossos clientes aparecem aqui.</p>
+    <div class="resultados-placeholder">
+      <p>Esta seção será preenchida com cases reais conforme os projetos avançam.</p>
+    </div>
+  </section>
+
+  <!-- ────────────────────────────────────────────
+       LEADS — seção desativada
+       Para ativar: remova o atributo [hidden] abaixo
+       e configure o endpoint do formulário em form action=""
+  ──────────────────────────────────────────── -->
+  <section id="leads" hidden>
+    <div class="form-card">
+      <div class="section-kicker" style="justify-content:center;">Solicitar proposta</div>
+      <h2>Vamos conversar?</h2>
+      <p class="section-sub">Preencha e entraremos em contato em até 24h.</p>
+      <form action="" method="POST">
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+        </div>
+        <div class="form-group">
+          <label for="empresa">Empresa</label>
+          <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="telefone">WhatsApp</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" />
+        </div>
+        <div class="form-group">
+          <label for="servico">Serviço de interesse</label>
+          <select id="servico" name="servico">
+            <option value="">Selecione...</option>
+            <option value="conteudo">Conteúdo para Redes Sociais</option>
+            <option value="seo">SEO</option>
+            <option value="anuncios">Anúncios Pagos</option>
+            <option value="reputacao">Gestão de Reputação</option>
+            <option value="dados">Análise de Dados</option>
+            <option value="site">Site / Landing Page</option>
+            <option value="completo">Solução completa</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-form">Solicitar proposta</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta-final">
+    <div class="cta-inner">
+      <div class="section-kicker" style="justify-content:center;">Pronto pra crescer?</div>
+      <h2>Começa com uma conversa.</h2>
+      <p>Sem enrolação. Conta o que você precisa e a gente vê o que faz sentido pro seu negócio.</p>
+      <a class="btn-primary" style="margin: 0 auto; display:inline-flex;" href="https://wa.me/5586981690159?text=Olá%2C%20vim%20pelo%20site%20da%20EGX%20mkt%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#hero" style="display:flex;align-items:center;">
+      <img src="../identidade/logo.png" alt="EGX mkt" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
+      <span style="display:none;font-size:18px;font-weight:900;letter-spacing:-0.03em;color:#F0F0F0;">EGX <span style="color:#3D9FD8;">mkt</span></span>
+    </a>
+    <div class="footer-info">
+      <p>egxempresa@gmail.com</p>
+      <p style="margin-top:4px;">© 2026 EGX mkt. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a class="wpp-float" href="https://wa.me/5586981690159?text=Olá%2C%20vim%20pelo%20site%20da%20EGX%20mkt%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+</body>
+</html>
